@@ -1,0 +1,21 @@
+Stone : Livingstone "http://www.dafont.com/livingstone.font"
+
+Candy : Emilys Candy "http://www.1001freefonts.com/emilys_candy.font"
+
+Lumber : AxelsWoodTypesMK "http://www.1001freefonts.com/axels_wood_types_mk.font"
+ 
+Arcade : ArcadeClassic "http://www.1001freefonts.com/arcade_classic.font"
+
+Beam Glow : Polentical Neon "http://www.1001fonts.com/polentical-neon-font.html"
+
+Cracked : Rocks__G "http://www.dafont.com/rocks-g.font"
+
+Connect : Neuropol X "http://www.1001freefonts.com/neuropolx.font"
+
+Gooey : Alba Matter "http://www.1001fonts.com/alba-font.html"
+
+Reflect : GoodGirl "http://www.dafont.com/good-girl.font"
+
+Gem & Steel : Prince Valiant "http://www.1001freefonts.com/prince_valiant.font"
+
+Framed : ARB 66 Neon Block JUN-37 "http://www.dafont.com/arb-66-neon-jun-37.font"
